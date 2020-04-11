@@ -4,5 +4,6 @@ This Wiki is an experiment to see if it works as a lightweight project managemen
 
 Let's see how it goes...
 
-[[Core Team|Core-Team]] 
+[[Core Team|Core-Team]]
+[[Volunteers Wanted!|Volunteers]]
 [['How To' Discussions|Discussions]]
