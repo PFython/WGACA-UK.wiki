@@ -1,3 +1,5 @@
+[[HOME|HOME]]
+
 [[1. Core Team|1. Core Team]]
 
 [[2. Contribute|2. Contribute]]
