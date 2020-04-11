@@ -1,6 +1,7 @@
 We're always on the lookout for people to help enhance, support, or localise WGACA so if you have some skills or experience and a bit of free time during Covid-19 'lockdown', please get in touch with the [[Core Team|Core-Team]].
 
 LOCALISATION
+
 We currently have people working on the following localisations:
 * English
 * Dutch
@@ -8,9 +9,11 @@ We currently have people working on the following localisations:
 * Italian
 
 GENERAL IMPROVEMENTS
+
 This app has been thrown together VERY quickly by volunteers who aren't even 'professional' coders in some cases.  We're very aware that the code itself may be less than ideal in terms of security, performance, readability, UI/UX best practice, and generally being 'Pythonic'.  We'd welcome help from experienced developers in raising the overall quality of the app, including general refactoring.  We also don't currently have a structured set of tests, mainly because we're still getting our heads around the best ways of doing that in Anvil.works, so any help getting this set up and running properly would be greatly appreciated too.
 
 SPECIFIC IMPROVEMENTS
+
 1 "Travelling salesman" algorithm.  Need a way to take a list of Deliveries and calculate the optimum route/sequence based on their addresses.
 
 2 Google Maps/Open Street Map integration.  Ability to pop up specific Street in a nice visual map (iframe?).  Ability to take the "Travelling salesman" route and plot it on a map.
