@@ -3,7 +3,7 @@ http://www.southwestlondon.tv/wgaca
 
 **Peter's Top Three Wiki Tips:**
 
-Create a new page and insert a reference to that page with `[[New Page Full Title|New-Page-Label]]`
+Create a reference to a new page then create it automatially with `[[New Page Full Title|New-Page-Label]]`
 
 Create an external link with `[Link Name](https://...)`
 
