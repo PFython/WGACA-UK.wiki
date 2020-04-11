@@ -2,13 +2,13 @@ Hi everyone... We hope you’re doing ok and staying safe during these difficult
 
 During ‘Lock-down’ the team at South West London TV created a free web app you can use on your computer or smart phone which we hope will get some community spirit going and make it easy for local people to help each other.
 
-It’s called What Goes Around Comes Around (WGACA) and it’s a tool for sharing and swapping food and drink, household goods, and over-the-counter medicines with those in need. You can post a Request to let people know you need urgent help; You can post Offers of surplus items you’re able to share; and you can volunteer as a Runner to pick up nearby Offers and deliver them where they’re most needed locally.
+It’s called **What Goes Around Comes Around** (WGACA) and it’s a tool for sharing and swapping food and drink, household goods, and over-the-counter medicines with those in need. You can post a Request to let people know you need urgent help; You can post Offers of surplus items you’re able to share; and you can volunteer as a Runner to pick up nearby Offers and deliver them where they’re most needed locally.
 
 It’s early days and we’re already working on a load of improvements to the app (mainly to protect against scammers and selfish misuse), but we wanted to start sharing it ASAP so that trusted people in the area can start helping each other.
 
 If it proves popular, my intention is to make the app and the data available to other charities (e.g. food banks), community groups, emergency services and other agencies who are better placed to manage logistics/distribution using the tool.
 
-TECHNOLOGY STACK
+### TECHNOLOGY STACK
 
 • Python 3.7 - because it’s all I know and I’m planning to have to make this happen on my own if necessary.
 
