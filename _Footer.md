@@ -5,6 +5,6 @@ http://www.southwestlondon.tv/wgaca
 
 Create a new page and insert a reference to that page with `[[New Page Full Title|New-Page-Label]]`
 
-Create an external link with `[Display Name](https://.../image.png)`
+Create an external link with `[Link Name](https://...)`
 
-Insert an image link with `![Display Name](https://.../image.png)`
+Insert an image link with `![Image Name](https://.../image.png)`
