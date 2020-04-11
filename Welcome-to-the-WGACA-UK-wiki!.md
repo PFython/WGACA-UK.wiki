@@ -10,7 +10,9 @@ This Wiki is an experiment to see if it works as a lightweight project managemen
 
 [[1. Core Team|Core-Team]]
 
-[[2. Volunteers Wanted!|Volunteers]]
+[[2. Contribute|Volunteers]]
 
-[[3. 'How To' Discussions|Discussions]]
+[[3. Discussions|Discussions]]
+
+[[4. Documentation|Documentation]]
 
