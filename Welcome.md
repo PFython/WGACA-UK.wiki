@@ -1,3 +1,0 @@
-Welcome to the WGACA-UK wiki!
-
-This is initially intended as a light-weight project management tool for volunteers working on localising and improving the WGACA app.  Let's see how it works out...
