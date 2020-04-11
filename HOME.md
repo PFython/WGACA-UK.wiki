@@ -12,7 +12,7 @@ This Wiki is an experiment to see if it works as a lightweight project managemen
 
 [[1. Core Team|1. Core Team]]
 
-[[2. Contribute|2. Volunteers]]
+[[2. Contribute|2. Contribute]]
 
 [[3. Discussions|3. Discussions]]
 
