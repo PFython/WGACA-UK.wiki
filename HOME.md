@@ -10,11 +10,11 @@ This Wiki is an experiment to see if it works as a lightweight project managemen
 
 ## Table of Contents
 
-[[1. Core Team|Core-Team]]
+[[1. Core Team|1. Core Team]]
 
-[[2. Contribute|Volunteers]]
+[[2. Contribute|2. Volunteers]]
 
-[[3. Discussions|Discussions]]
+[[3. Discussions|3. Discussions]]
 
-[[4. Documentation|Documentation]]
+[[4. Documentation|4. Documentation]]
 
