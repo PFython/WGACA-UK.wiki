@@ -6,6 +6,8 @@ This Wiki is an experiment to see if it works as a lightweight project managemen
 
 ## News
 
+**11 April 2020:** Resetting the TEST database.  All Test Users will need to re-register.
+
 **11 April 2020:** Github Wiki set up for project management and collaboration.
 
 **9 April 2020:** Added considerably more UK addresses using wgaca_utils.py to import Streets.
