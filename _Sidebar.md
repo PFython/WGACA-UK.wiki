@@ -1,7 +1,9 @@
-1. Core Team
+[[0. HOME|HOME]]
 
-2. Contribute
+[[1. Core Team|Core-Team]]
 
-3. Discussions
+[[2. Contribute|Volunteers]]
 
-4. Documentation
+[[3. Discussions|Discussions]]
+
+[[4. Documentation|Documentation]]
