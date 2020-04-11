@@ -4,4 +4,5 @@ This Wiki is an experiment to see if it works as a lightweight project managemen
 
 Let's see how it goes...
 
-[[my internal link|internal-ref]] 
+[[Core Team|Core-Team]] 
+[['How To' Discussions|Discussions]]
