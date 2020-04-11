@@ -4,9 +4,9 @@ This Wiki is an experiment to see if it works as a lightweight project managemen
 
 ## TABLE OF CONTENTS
 
-[[Core Team|Core-Team]]
+[[1. Core Team|Core-Team]]
 
-[[Volunteers Wanted!|Volunteers]]
+[[2. Volunteers Wanted!|Volunteers]]
 
-[['How To' Discussions|Discussions]]
+[[3. 'How To' Discussions|Discussions]]
 
