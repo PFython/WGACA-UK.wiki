@@ -1,3 +1,190 @@
+# Current "State of the Art" of Localisation topic
+WGACA APP was born en-GB - UK-London based.
+COVID-19's spread is worldwide and we think the APP and its underlying idea could be useful worldwide.
+Since WGACA is intended to be used by all kind of people, no english-language knowledge can be assumed on worldwide audience.
+
+So the need for localised versions of WGACA APP.
+
+This wiki page is intended to provide some sort of guidance to people wanting to fork their own country-localised WGACA clone, so to make their experience somewhat smooth and quick.
+
+This kind of audience need to read just _State of the Art_ chapter.
+## Aspects of Localisation
+Localisation is not simply "Translation". Translation to another language is just one of the aspects.
+
+We can identify easily at least the following localisation sub-topics:
+* language translation
+* data formats: e.g. currency, date format
+* address data
+
+Only translation has been somewhat managed by now.
+
+## Current state - per Topic
+### Translation
+Translation itself can be broken down to at least two subtopics:
+1. ANVIL's IDE design-time text-like components properties
+2. run-time strings set in code
+
+By now, we've focused on step 1 only.
+
+For the reasons outlined in _History_ chapter, we've chosen to integrate excellent [Shaun's *Translations* ANVIL's library](https://anvil.works/library/localisation). Currently, this library has two small bugs you'll need to fix yourself. See relative section below.
+
+This library allows you to leave all your ANVIL Component's ```text``` properties unchanged, *Translations* will do _the magic_ runtime.
+
+This library requires you to:
+1. build a big dictionary, with all the translations you may need
+2. register all components (and their properties) you want to translate.
+
+Building these two items by hand is long, difficult and error-prone. Se we've developed a small script that can do this automatically, in order to standardize things, reduce errors and guide you with code-snippets and suggestions in the adoption of *Translations*.
+
+#### Build your dictionary and code for Translations adoption
+##### Prerequisites
+This is a task that cannot be made inside ANVIL's IDE. At lease not yet. You'll need a locally-installed python interpreter on you own.
+
+You'll also need to install required libraries: [yaml](https://pypi.org/project/PyYAML/), [dicttoxml](https://pypi.org/project/dicttoxml/) and [lxml](https://pypi.org/project/lxml/).
+
+##### Download WGACA as a single YAML file
+Next you'll need to get the whole WGACA APP as a single YAML file. 
+To do so, follow these steps.
+
+First, you'll need to fork a WGACA clone in your ANVIL's account. If you're not new to ANVIL you already know what I'm talking about: just click this [WGACA official DEV APP clone link](https://anvil.works/build#clone:P33PVE5OAIUCIJY3=TH42XLEGYI2TOLUOUTEK7QAO) to have it added to your ANVIL's space.
+
+Then open your cloned APP, go to the settings menu:
+
+[[images/translation/settings_menu.png]]
+
+click on _Share APP_ and then on _Download as a file_:
+
+[[images/translation/download_as_file.png]]
+
+Now you should have a nice and big ```.yaml``` file sitting in your _Downloads_ folder.
+
+##### Build your Translations dict and code snippets
+Next, fire your preferred Python editor/IDE (e.g. [PyCharm Community Edition](https://www.jetbrains.com/pycharm/download/#section=windows)), create a blank new project and paste this source code:
+
+```
+import yaml
+import dicttoxml
+from lxml import etree
+
+with open("<your_downloaded_yaml_file_name>.yaml", 'r') as stream:
+    yaml_object = yaml.safe_load(stream)
+    xml_object = dicttoxml.dicttoxml(yaml_object)
+    root = etree.fromstring(xml_object)
+    tree = etree.ElementTree(root)
+    nodes = root.xpath("/root/forms//text")
+    locale = {}
+    forms = {}
+    for node in nodes:
+        node_text = node.text
+        # skip empty text fields
+        if (not node_text is None) and (len(node_text) > 0):
+            # get all sensitive info: form name, component name, component type
+            node_path = tree.getpath(node)
+            parent_base_path = '/'.join(node_path.split('/')[0:-2])
+            component_type_path = parent_base_path + '/type'
+            component_name_path = parent_base_path + '/name'
+            form_path = '/'.join(node_path.split('/')[0:4])+'/class_name'
+            form_name = root.xpath(form_path)[0].text
+            component_name = root.xpath(component_name_path)[0].text
+            component_type = root.xpath(component_type_path)[0].text
+            # create empty form dict if not yet existing
+            if not form_name in forms.keys():
+                forms[form_name] = {}
+            # populate translations dict
+            if node_text not in locale.keys():
+                locale[node_text] = 'your translation here'
+            # populate component's data inside form
+            if component_name not in forms[form_name].keys():
+                forms[form_name][component_name] = "Translations.register_translation(self.{cn}, 'text')".format(
+            cn=component_name)
+
+    with open('output.py','w', encoding="utf-8") as output:
+        output.encoding
+        output.write('##################################################\n')
+        output.write('##  INSERT THIS DICTIONARY IN YOUR MAIN MODULE  ##\n')
+        output.write('##################################################\n')
+        output.write('MY_LOCALE = {')
+        for text_key in locale.keys():
+            brackets = '"' if text_key.find('\n') == -1 else '"""'
+            #brackets = '"'
+            output.write('\t{br}{tk}{br}: {br}{tv}{br},\n'.format(br=brackets,
+                                                                  tk=text_key.replace('"','\\"'), #.replace('\n','\\n'),
+                                                                  tv=locale[text_key]))
+        output.write('}')
+        output.write('\n')
+        output.write('##################################################\n')
+        output.write('##  INSERT THIS CODE IN YOUR MAIN\'s init method ##\n')
+        output.write('##################################################\n')
+        output.write('Translations.set_dictionary(\'<your_locale_2_digits_code>\', MY_LOCALE)\n')
+        output.write('Translations.set_locale(\'<your_locale_2_digits_code>\')\n')
+        output.write('Translations.initialise(\'<your_locale_2_digits_code>\')\n')
+        output.write('\n')
+
+        for form in forms.keys():
+            output.write('#################################################\n')
+            output.write('##  INSERT THIS CODE IN FORM: {fn}\'s show method\n'.format(fn=form))
+            output.write('#################################################\n')
+            for component in forms[form].keys():
+                output.write('{cv}\n'.format(cv=forms[form][component]))
+            output.write('\n')
+```
+Replace with your values these placeholders:
+* <your_downloaded_yaml_file_name>
+* <your_locale_2_digits_code>
+
+and execute the script.
+At the end, if everything proceeded without errors, you should have a nice ```output.py``` new file sitting in your folder.
+
+##### output.py file contents and usage
+Let's have a look at this file, here's an example from my ```IT``` translation.
+###### The Translations dictionary
+At the beginning you have a big translation dictionary, with all the _english_ textes found in the APP and a _"your translation here"_ placeholder for your translations.
+
+Please note that if the source english text is a multi-line text, then we suppose the translation will be a multi-line text as well, so _triple brackets_ are used.
+
+You'll need to place this big dictionary in your localised APP's main client module, just after all the ```import ...``` statements.
+###### Translations Library initialistaion
+Next in ```output.py``` you'll find the code you need to insert in your APP's main client module ```Init``` method to initialise *Translations* library:
+```
+##################################################
+##  INSERT THIS CODE IN YOUR MAIN's init method ##
+##################################################
+Translations.set_dictionary('<your_locale_2_digits_code>', MY_LOCALE)
+Translations.set_locale('<your_locale_2_digits_code>')
+Translations.initialise('<your_locale_2_digits_code>')
+```
+*Note*: you'll also need to include the appropriate import statement in your APP's main client module and in all the forms cited in your ```output.py```
+```
+from Translations import Translations
+```
+###### Translations in the other forms
+Next in ```output.py``` you'll find the code you need to insert in your APP forms' ```Show``` methods to get the translations magic happen, e.g.:
+```
+#################################################
+##  INSERT THIS CODE IN FORM: HomePage's show method
+#################################################
+Translations.register_translation(self.menu_about, 'text')
+Translations.register_translation(self.menu_my_offers, 'text')
+Translations.register_translation(self.menu_my_requests, 'text')
+Translations.register_translation(self.menu_my_matches, 'text')
+Translations.register_translation(self.menu_my_deliveries, 'text')
+Translations.register_translation(self.menu_my_data, 'text')
+```
+
+Then you should be done!
+
+#### Translations library bugs and relative bugfix
+This section is needed until Shaun will publish an updated version of the official library, then will be removed.
+
+### Data formats
+Not managed. Each localisation will need to change it by hand in cloned-APP code.
+
+### Address data
+Currently WGACA APP is not relying on a hard-coded London-only streets DB. 
+
+This DB must be localised by hand as well, at least until the main WGACA APP will refer to some kind of country-independent online street data service.
+
+# History of Localisation topic
 **Need for translation**
 
 Labels, texts, wordings used on the pages and in most gui-element has a language specific text which is hardcoded in the first MVP version. (made for UK)
