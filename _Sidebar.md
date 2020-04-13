@@ -8,6 +8,6 @@
 
     3.1 [[Localisation|Localisation]]
 
-    3.2 [[License type|Licenses]]
+    3.2 [[Licenses|Licenses]]
 
 1. [[Documentation|4. Documentation]]
