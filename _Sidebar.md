@@ -6,4 +6,8 @@
 
 1. [[Discussions|3. Discussions]]
 
+    3.1 [[Localisation|Localisation]]
+
+    3.2 [[License type|Licenses]]
+
 1. [[Documentation|4. Documentation]]
