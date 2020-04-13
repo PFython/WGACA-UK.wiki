@@ -5,6 +5,7 @@
 This Wiki is an experiment to see if it works as a lightweight project management tool for WGACA enhancements, support, and localisations.  Let's see how it goes...
 
 ## News
+**13 April 2020:** Very excited to have added "Show Route" mapping to Matches & Deliveries.
 
 **11 April 2020:** Resetting the TEST database.  All Test Users will need to re-register.
 
