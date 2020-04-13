@@ -26,7 +26,7 @@ Translation itself can be broken down to at least two subtopics:
 
 By now, we've focused on step 1 only.
 
-For the reasons outlined in _History_ chapter, we've chosen to integrate excellent [Shaun's *Translations* ANVIL's library](https://anvil.works/library/localisation). Currently, this library has two small bugs you'll need to fix yourself. See relative section below.
+For the reasons outlined in _History_ chapter, we've chosen to integrate excellent [Shaun's *Translations* ANVIL's library](https://anvil.works/library/localisation). Currently, this library has two small bugs you'll need to fix yourself. See [relative section below](https://github.com/PFython/WGACA-UK/wiki/Localisation-Translation#translations-library-bugs-and-relative-bugfix).
 
 This library allows you to leave all your ANVIL Component's ```text``` properties unchanged, *Translations* will do _the magic_ runtime.
 
