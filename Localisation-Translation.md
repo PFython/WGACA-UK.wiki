@@ -1,3 +1,19 @@
+# Table of Contents
+* [Current "State of the Art" of Localisation topic](#current-state-of-the-art-of-localisation-topic)
+  * [Aspects of Localisation](#aspects-of-localisation)
+  * [Current state - per topic](#current-state---per-topic)
+    * [Translation](#translation)
+      * [Build your dictionary and code for Translations adoption](#build-your-dictionary-and-code-for-translations-adoption)
+      * [Merge automatically generated dict and code intoyour APP](#merge-automatically-generated-dict-and-code-into-your-app)
+      * [Translations library bugs and relative bugfix](#translations-library-bugs-and-relative-bugfix)
+    * [Data formats](#data-formats)
+    * [Address data](#address-data)
+* [History of Localisation topic](#history-of-localisation-topic)
+  * [Need for translation](#need-for-translation)
+  * [Technical alternatives](#technical-alternatives)
+  * [Emerging hybrid solution](#emerging-hybrid-solution)
+  * [Bug and solution](#bug-and-solution)
+
 # Current "State of the Art" of Localisation topic
 WGACA APP was born en-GB - UK-London based.
 COVID-19's spread is worldwide and we think the APP and its underlying idea could be useful worldwide.
@@ -176,17 +192,53 @@ Then you should be done!
 
 #### Translations library bugs and relative bugfix
 This section is needed until Shaun will publish an updated version of the official library, then will be removed.
+Most of this section's content is taken from [this post on ANVIL's forum](https://anvil.works/forum/t/bug-in-localisation-library/4699).
+In that post you can find all the story but here we're interested only to what you have to do in order to fix those two little bugs.
+
+##### Bug #1
+Open **Translations** library, head to _Translations_ module code and look for this part:
+```python
+TRANSLATIONS_LOWER = {}
+def initialise(locale=None):
+  """Set the library up - construct a lower-case dictionary so we can fall back to case-insensitive comparisons."""
+  for locale, dictionary in TRANSLATIONS.items():
+    for original, translated in dictionary.items():
+      if locale not in TRANSLATIONS_LOWER:
+        TRANSLATIONS_LOWER[locale] = {}
+      TRANSLATIONS_LOWER[original.lower()] = translated.lower() # <===== THIS LINE
+  if locale is not None:
+    set_locale(locale)
+```
+Now, if the line highlghted with _THIS LINE_ text is present, please change it to:
+```
+      TRANSLATIONS_LOWER[locale][original.lower()] = translated.lower()
+```
+otherwise the key lookup in ```translate``` function will raise an error:
+```python
+def translate(original):
+  """Translate a given string."""
+  if LOCALE in TRANSLATIONS: 
+    if original in TRANSLATIONS[LOCALE] or original.lower() in TRANSLATIONS_LOWER[LOCALE]:
+      return TRANSLATIONS[LOCALE][original]
+  return original
+```
+##### Bug #2 - in the docs, not in the code.
+Even if [Translations documentation page](https://anvil.works/library/localisation) doesn't mention it, remember to call the ```initialise``` method after ```set_dictionary``` and ```set_locale```.
+```python
+Translations.initialise('IT')
+```
+otherwise the TRANSLATIONS_LOWER dicitonary never gets built.
 
 ### Data formats
 Not managed. Each localisation will need to change it by hand in cloned-APP code.
 
 ### Address data
-Currently WGACA APP is not relying on a hard-coded London-only streets DB. 
+Currently WGACA APP is relying on a hard-coded London-only streets DB. 
 
 This DB must be localised by hand as well, at least until the main WGACA APP will refer to some kind of country-independent online street data service.
 
 # History of Localisation topic
-**Need for translation**
+## Need for translation
 
 Labels, texts, wordings used on the pages and in most gui-element has a language specific text which is hardcoded in the first MVP version. (made for UK)
 
@@ -194,7 +246,7 @@ Italy, Netherlands and Sweden expressed need to localise.
 
 A manual harcoded effort per country could initially be faster to market but Peter and Aldo had a dialogue regarding automation and building a simplified onboarding experience for new countries and languages.
 
-**Technical alternatives**
+## Technical alternatives
 
 There seemed to be two different approaches. Two different alternatives where discussed. One was related to using tools for looking through source code to automatically find text for translation. There where a need to perform an update on the MVP to make it language aware.
 
@@ -202,7 +254,7 @@ There seemed to be two different approaches. Two different alternatives where di
 
 - Another approach was using a similar one source for reference of translations but that could keep the sourcecode of existing hardcoded text to be unchanged and still be hardcoded. That approach used another way of registering each translatable component in the gui that needed to be translated.
 
-**Emerging hybrid solution**
+## Emerging hybrid solution
 
 Tommy saw a brilliant post by Saun. [A Translation module](https://anvil.works/library/localisation)
 
@@ -223,7 +275,7 @@ In my clone I exported my WGACAUKDEVTEST.yaml file.
 
 I executed specific code from Aldo to read yaml and to produce an output.py file.
 
-![[images/translation/code_yaml_topy.png]]
+[[images/translation/code_yaml_topy.png]]
 
 It generated an output.py file which I then modified for the Swedish SE Locale and translation.
 
@@ -258,7 +310,7 @@ Sample of a page translated to Swedish - SE -locale
 
 [[images/translation/translated_sample_swedish.png]]
 
-**Bug and Solution**
+## Bug and Solution
 
 Aldo found a bug and solution - reported back to Saun
 
