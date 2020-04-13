@@ -5,7 +5,7 @@
 This Wiki is an experiment to see if it works as a lightweight project management tool for WGACA enhancements, support, and localisations.  Let's see how it goes...
 
 ## News
-**13 April 2020:** Add a pop-up News/Updates alert with check to see if user has already read it.
+**13 April 2020:** Added a pop-up News/Updates alert with check to see if user has already read it.
 
 **13 April 2020:** New client script _DeveloperTools added, with check to see if user['admin'] is true.  I thought this would be a good place to put your localisation scripts for easy access?
 
