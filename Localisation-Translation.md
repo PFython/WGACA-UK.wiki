@@ -61,7 +61,7 @@ Now you should have a nice and big ```.yaml``` file sitting in your _Downloads_ 
 ##### Build your Translations dict and code snippets
 Next, fire your preferred Python editor/IDE (e.g. [PyCharm Community Edition](https://www.jetbrains.com/pycharm/download/#section=windows)), create a blank new project and paste this source code:
 
-```
+```python
 import yaml
 import dicttoxml
 from lxml import etree
@@ -145,7 +145,7 @@ Please note that if the source english text is a multi-line text, then we suppos
 You'll need to place this big dictionary in your localised APP's main client module, just after all the ```import ...``` statements.
 ###### Translations Library initialistaion
 Next in ```output.py``` you'll find the code you need to insert in your APP's main client module ```Init``` method to initialise *Translations* library:
-```
+```python
 ##################################################
 ##  INSERT THIS CODE IN YOUR MAIN's init method ##
 ##################################################
@@ -154,12 +154,12 @@ Translations.set_locale('<your_locale_2_digits_code>')
 Translations.initialise('<your_locale_2_digits_code>')
 ```
 *Note*: you'll also need to include the appropriate import statement in your APP's main client module and in all the forms cited in your ```output.py```
-```
+```python
 from Translations import Translations
 ```
 ###### Translations in the other forms
 Next in ```output.py``` you'll find the code you need to insert in your APP forms' ```Show``` methods to get the translations magic happen, e.g.:
-```
+```python
 #################################################
 ##  INSERT THIS CODE IN FORM: HomePage's show method
 #################################################
