@@ -5,7 +5,7 @@
 This Wiki is an experiment to see if it works as a lightweight project management tool for WGACA enhancements, support, and localisations.  Let's see how it goes...
 
 ## News
-**@Tommy **and **@Aldo** - feel free to add updates about your localisation work here!
+**@Tommy** and **@Aldo** - feel free to add updates about your localisation work here!
 
 **13 April 2020:** Added a pop-up News/Updates alert with check to see if user has already read it.
 
