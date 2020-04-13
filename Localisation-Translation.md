@@ -134,7 +134,8 @@ Replace with your values these placeholders:
 
 and execute the script.
 At the end, if everything proceeded without errors, you should have a nice ```output.py``` new file sitting in your folder.
-
+#### Merge automatically generated dict and code into your APP
+Now you've built your dict and code snippets, let's see how to use them in your code.
 ##### output.py file contents and usage
 Let's have a look at this file, here's an example from my ```IT``` translation.
 ###### The Translations dictionary
