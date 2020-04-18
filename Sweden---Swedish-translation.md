@@ -1,1 +1,45 @@
 Add content ...
+
+
+
+A pseudo interpretation of the structure of the UP Dictionary for addresses
+`{ 
+	"Country":{
+		"Bourough 1, City 1" :{
+			"SubArea 1 B1C1": [
+				"Adress 1",
+				"Adress 2",
+				"Adress 3"
+			 ],
+			 "SubArea 2 B1C1": [
+				"Adress 4",
+				"Adress 5",
+				"Adress 6"
+			 ]
+			},
+		"Bourough 2, City 1" :{
+			"SubArea 1 B2C1": [
+				"Adress 7",
+				"Adress 8",
+				"Adress 9"
+			 ],
+			 "SubArea 2 B2C1": [
+				"Adress 10",
+				"Adress 11",
+				"Adress 12"
+			 ]
+			},
+		"Bourough 1, City 2" :{
+			"SubArea 1 B1C2": [
+				"Adress 13",
+				"Adress 14",
+				"Adress 15"
+			 ],
+			 "SubArea 2 B1C2": [
+				"Adress 16",
+				"Adress 17",
+				"Adress 18"
+			 ]		 
+			}
+		}
+}`
