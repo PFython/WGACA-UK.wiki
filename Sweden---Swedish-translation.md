@@ -101,6 +101,10 @@ The above solution takes 2 Excel spreadsheet from the Agency and fixes them, mer
 
 Next step is to fix - Address level details per subarea in the kommuner - all of the logistics is using postal codes and coordinates.
 
+
+The postal codes is not easily mapped to areas - same street can have different post code numbering.
+
+There are actual streets that exists even in different "Kommuner", "Regioner" by spanning the area borders
 ## Postal codes
 
 At present, there are approximately 17,000 postcodes in Sweden.
