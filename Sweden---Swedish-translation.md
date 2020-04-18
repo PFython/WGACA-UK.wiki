@@ -2,6 +2,22 @@ Add content ...
 
 ## Sweden Address, Postal Code issues
 
+The address data for UK has a structure with "Country":{
+		"Bourough 1, City 1" :{
+			"SubArea 1 B1C1": [
+				"Adress 1",
+				"Adress 2",
+				"Adress 3"
+
+The similar structure for SE
+'Sweden':{
+		'Kommun 1, Landsting 1' :{
+			'Kommundel 1 K1L1': [
+				'Adress 1',
+				'Adress 2',
+				'Adress 3'
+			 ],
+
 Sharing my summary of the issues regarding the way "Kommuner" , "Län" , "Landsting ", "Regioner" and "Postkoder" is handled in Sweden - or rather lack of Open Data, Open APIs that are really useful for all developer ecosystems. I am in the process right now of merging and preparing data sets, structure and APIs for some applications. Please comment and share your oppinions and proposals for next step.
 We need as a community to fix this together. This is posted at Idare integration community as well 
 
