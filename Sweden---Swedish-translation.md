@@ -1,6 +1,41 @@
 Add content ...
 
-A translation of the Product_Data_UK to a Swedish Product_Data_SE
+A translation of the Unit_Data_UK to Swedish
+`
+units = """gram
+kilogram
+milliliter
+centiliter
+liter
+påsar (liten)
+påsar (mellan)
+påsar (stor)
+flaskor (liten)
+flaskor (mellan)
+flaskor (stor)
+lådor (liten)
+lådor (mellan)
+lådor (stor)
+burkar (liten)
+burkar (mellan)
+burkar (stor)
+objekt (liten)
+objekt (mellan)
+objekt (stor)
+glasburkar (liten)
+glasburkar (mellan)
+glasburkar (stor)
+paket (liten)
+paket (mellan)
+paket (stor)
+plåtburkar (liten)
+plåtburkar (mellan)
+plåtburkar (stor)"""
+
+`
+
+
+A translation of the Product_Data_UK to Swedish Product_Data_SE
 `
 products =  """Barnartiklar | Board Games / Puzzles
 Barnartiklar | Övningsböcker
