@@ -1,5 +1,251 @@
 Add content ...
 
+A translation of the Product_Data_UK to a Swedish Product_Data_SE
+`
+products =  """Barnartiklar | Board Games / Puzzles
+Barnartiklar | Övningsböcker
+Barnartiklar | Papper, linjerat
+Barnartiklar | Papper, vanligt
+Barnartiklar | Pennor - stift
+Barnartiklar | Pennor
+Barnartiklar | Sagoböcker
+Barnartiklar | Studiehandböcker / Revisionshjälpmedel / Flash-kort
+Barnartiklar | Leksaker
+Drycker | Kolsyrad | Citrussmaker
+Drycker | Kolsyrad | Coca Cola / Pepsi
+Drycker | Kolsyrad | Energy / Sport
+Drycker | Kolsyrad | Ginger Beer / Ale
+Drycker | Kaffe | Kaffebönor
+Drycker | Kaffe | Bryggkaffe
+Drycker | Kaffe | Snabbkaffe
+Drycker | Fruktjuice | Äppeljuice
+Drycker | Fruktjuice | Apelsinjuice
+Drycker | Fruktjuice | Andra smaker
+Drycker | Mjölk | Kokos / Soya etc.
+Drycker | Mjölk | Smaksatt mjölk
+Drycker | Te | Örtte / Fruktte
+Drycker | Te | Tepåsar
+Drycker | Vatten | Mineralvatten (kolsyrad)
+Drycker | Vatten | Mineralvatten (utan kolsyra)
+Livsmedel | Barnmat & Dryck | Barnmat, 10 månader och över
+Livsmedel | Barnmat & Dryck | Barnmat, 12 månader och över
+Livsmedel | Barnmat & Dryck | Barnmat, 4 månader och över
+Livsmedel | Barnmat & Dryck | Barnmat, 7 månader och över
+Livsmedel | Barnmat & Dryck | Barnmat, Efterrätt
+Livsmedel | Barnmat & Dryck | Välling, Nyfödd
+Livsmedel | Barnmat & Dryck | Välling, Under 1 år
+Livsmedel | Barnmat & Dryck | Välling, Över 1 år
+Livsmedel | Bakning | Bakpulver
+Livsmedel | Bakning | Bikarbonat
+Livsmedel | Bakning | Majsmjöl
+Livsmedel | Bakning | Lemon / Lime Juice
+Livsmedel | Bakning | Vetemjöl
+Livsmedel | Bakning | Självjäsande mjöl
+Livsmedel | Bakning | Stark brödmjöl
+Livsmedel | Bakning | Socker
+Livsmedel | Bakning | Jäst
+Livsmedel | Kryddor | Brun sås
+Livsmedel | Kryddor | Stark sås
+Livsmedel | Kryddor | Ketchup
+Livsmedel | Kryddor | Majonnäs
+Livsmedel | Kryddor | Senap
+Livsmedel | Kryddor | Såjasås
+Livsmedel | Kryddor | Vinäger
+Livsmedel | Matlagningssås | Bolognese
+Livsmedel | Matlagningssås | Chilli Con Carne
+Livsmedel | Matlagningssås | Curry
+Livsmedel | Matlagningssås | Pesto
+Livsmedel | Matlagningssås | Sweet and Sour
+Livsmedel | Mejeri | Ost, Annat
+Livsmedel | Mejeri | Ost, Skivor
+Livsmedel | Mejeri | Cream
+Livsmedel | Mejeri | Hård ost t.ex. Cheddarost
+Livsmedel | Mejeri | Glass
+Livsmedel | Mejeri | Mjukost
+Livsmedel | Mejeri | Yoghurt (smaksatt)
+Livsmedel | Mejeri | Yoghurt (naturell)
+Livsmedel | Frukt | Äpplen
+Livsmedel | Frukt | Avocado
+Livsmedel | Frukt | Bananer
+Livsmedel | Frukt | Blåbär
+Livsmedel | Frukt | Körsbär
+Livsmedel | Frukt | Grapefrukt
+Livsmedel | Frukt | Vindruvor
+Livsmedel | Frukt | Kiwis
+Livsmedel | Frukt | Citron/limefrukter 
+Livsmedel | Frukt | Meloner
+Livsmedel | Frukt | Nectariner
+Livsmedel | Frukt | Apelsiner
+Livsmedel | Frukt | Persikor
+Livsmedel | Frukt | Päron
+Livsmedel | Frukt | Plommon
+Livsmedel | Frukt | Hallon
+Livsmedel | Frukt | Jordgubbar
+Livsmedel | Kött | Bacon
+Livsmedel | Kött | Nötkött, Diced
+Livsmedel | Kött | Nötkött, Halal
+Livsmedel | Kött | Nötkött, Biffstek Rib
+Livsmedel | Kött | Nötkött, Kosher
+Livsmedel | Kött | Nötkött, Minced
+Livsmedel | Kött | Nötkött, Steak
+Livsmedel | Kött | Kyckling, Bröst
+Livsmedel | Kött | Kyckling, Skivad
+Livsmedel | Kött | Kyckling, Halal
+Livsmedel | Kött | Kyckling, Kosher
+Livsmedel | Kött | Kyckling, Lår
+Livsmedel | Kött | Kyckling, Vingar
+Livsmedel | Kött | Frankfurter korvar
+Livsmedel | Kött | Skinka
+Livsmedel | Kött | Lamm, Kotlett
+Livsmedel | Kött | Lamm, Skivad
+Livsmedel | Kött | Lamm, Halal
+Livsmedel | Kött | Lamm, Biff
+Livsmedel | Kött | Lamm, Kosher
+Livsmedel | Kött | Lamm, Minced
+Livsmedel | Kött | Fläsk, Korv
+Livsmedel | Kött | Fläsk, Kotlett 
+Livsmedel | Kött | Fläsk, Skivad
+Livsmedel | Kött | Fläsk, Biff
+Livsmedel | Färdigmat | Kinesisk
+Livsmedel | Färdigmat | Kinesisk, Vegetarisk 
+Livsmedel | Färdigmat | Indisk
+Livsmedel | Färdigmat | Indisk, Vegetarisk
+Livsmedel | Färdigmat | Kött / Fisk och Pasta t.ex. Spaghetti Bolognese
+Livsmedel | Färdigmat | Kött / Fisk och ris t.ex. Chilli Con Carne
+Livsmedel | Färdigmat | Kött / Fisksoppa
+Livsmedel | Färdigmat | Kött Pizza
+Livsmedel | Färdigmat | Ris och grönsaker
+Livsmedel | Färdigmat | Thai
+Livsmedel | Färdigmat | Thai, Vegetarisk
+Livsmedel | Färdigmat | Vegetarisk soppa
+Livsmedel | Färdigmat | Vegetarisk Pasta
+Livsmedel | Färdigmat | Vegetarisk Pizza
+Livsmedel | Smörgåspålägg | Choklad / Hasselnötscreme
+Livsmedel | Smörgåspålägg | Sylt / Marmelad
+Livsmedel | Smörgåspålägg | Marmite / Vegemite
+Livsmedel | Smörgåspålägg | Jordnötssmör
+Livsmedel | Fisk & Skaldjur | Torsk
+Livsmedel | Fisk & Skaldjur | Fiskpinnar
+Livsmedel | Fisk & Skaldjur | Kolja
+Livsmedel | Fisk & Skaldjur | Makrill
+Livsmedel | Fisk & Skaldjur | Spätta
+Livsmedel | Fisk & Skaldjur | Seabass
+Livsmedel | Fisk & Skaldjur | Räkor / Kräftor
+Livsmedel | Fisk & Skaldjur | Tonfisk
+Livsmedel | Fisk & Skaldjur | Sill
+Livsmedel | Snacks | Kex
+Livsmedel | Snacks | Kakor
+Livsmedel | Snacks | Havregryn / Energy Bars
+Livsmedel | Snacks | Choklad / konfektyr
+Livsmedel | Snacks | Chips, kött smaksatt
+Livsmedel | Snacks | Chips, vegetarisk smaksatt
+Livsmedel | Snacks | Frukt / nötter
+Livsmedel | Staples | Bagels
+Livsmedel | Staples | Baked Beans
+Livsmedel | Staples | Frukosflingor
+Livsmedel | Staples | Gluten Free Bröd
+Livsmedel | Staples | Gravy/Lager/Bouillon
+Livsmedel | Staples | Örter
+Livsmedel | Staples | Havre
+Livsmedel | Staples | Oliv/Solros/Raps/Vegetabilisk Olja
+Livsmedel | Staples | Pasta
+Livsmedel | Staples | Peppar
+Livsmedel | Staples | Pitabröd
+Livsmedel | Staples | Ris
+Livsmedel | Staples | Salt
+Livsmedel | Staples | Kryddor
+Livsmedel | Staples | Tortilla Wrap
+Livsmedel | Grönsaker | Sparris
+Livsmedel | Grönsaker | Aubergine
+Livsmedel | Grönsaker | Broccoli
+Livsmedel | Grönsaker | Morötter
+Livsmedel | Grönsaker | Blomkål
+Livsmedel | Grönsaker | Selleri
+Livsmedel | Grönsaker | Zucchini
+Livsmedel | Grönsaker | Gurkor
+Livsmedel | Grönsaker | Grönsallad
+Livsmedel | Grönsaker | Mix Veg
+Livsmedel | Grönsaker | Svamp
+Livsmedel | Grönsaker | Lök
+Livsmedel | Grönsaker | Ärtor
+Livsmedel | Grönsaker | Chillipeppar
+Livsmedel | Grönsaker | Potatis
+Livsmedel | Grönsaker | Spenat
+Livsmedel | Grönsaker | Squash
+Livsmedel | Grönsaker | Sötmajs
+Livsmedel | Grönsaker | Tomater
+Hygien | Antiperspirant / Deodorant
+Hygien | Baby Lotion / Oil
+Hygien | Baby Pull-ups
+Hygien | Baby Wipes
+Hygien | Bandages / Dressings
+Hygien | Cotton Buds
+Hygien | Cotton Wool
+Hygien | Dental Floss
+Hygien | Indigestion / Antacid
+Hygien | Latex Gloves
+Hygien | Lip Balm
+Hygien | Moisturiser
+Hygien | Munvatten
+Hygien | Blöjor / 11kg till 22kg
+Hygien | Blöjor / 13+ kg
+Hygien | Blöjor / 2kg till 5kg
+Hygien | Blöjor / 4kg till 9kg
+Hygien | Blöjor / 7kg till 16kg
+Hygien | Blöjpåsar
+Hygien | Plåster
+Hygien | Rakblad/hyvlar
+Hygien | Shampoo / Conditioner
+Hygien | Rakkräm / Gel
+Hygien | Tvål / Dush Gel
+Hygien | Tamponger / Sanitärhandukar
+Hygien | Tandkräm
+Hygien | Vitaminer / Supplement
+Husgeråd | Luftfräschare
+Husgeråd | Aluminium Foile
+Husgeråd | Bakpapper
+Husgeråd | Badrumsrengöring
+Husgeråd | Blekmedel
+Husgeråd | Diskmaskin tvål / tabletter
+Husgeråd | Desinfektionsmedel
+Husgeråd | Skäljmedel
+Husgeråd | Soppåsar
+Husgeråd | Fönsterputs
+Husgeråd | Köksrengöring
+Husgeråd | Moppar / Dammsuarpåsar
+Husgeråd | Servetter
+Husgeråd | Pappershandukar
+Husgeråd | Plastfolie
+Husgeråd | Sandwich / Fryspåsar
+Husgeråd | Svampar / Skrubb
+Husgeråd | Toalettrengörare
+Husgeråd | Tvättpulver / Tvättmedel
+Husgeråd | Diskmedel
+Nödvändigheter | Mot diarré
+Nödvändigheter | Antihistamin
+Nödvändigheter | Antiseptisk kräm / spray
+Nödvändigheter | Aspirin
+Nödvändigheter | Batterier
+Nödvändigheter | Bröd
+Nödvändigheter | Smör / Margarin
+Nödvändigheter | Ljus
+Nödvändigheter | Förkylnings- / influensa- / bihåle-kurer
+Nödvändigheter | Ansiktsmask
+Nödvändigheter | Handdesinfektion
+Nödvändigheter | Ibuprofen
+Nödvändigheter | Tändstickor
+Nödvändigheter | Mjölk
+Nödvändigheter | Paracetamol
+Nödvändigheter | Termometer
+Nödvändigheter | Halstabletter
+Nödvändigheter | Toalettpapper
+Husdjur | Katt Livsmedel 
+Husdjur | Katt Sand
+Husdjur | Katt Snacks
+Husdjur | Hund Livsmedel
+Husdjur | Hund Avfallspåsar
+Husdjur | Hund Snacks"""
+`
 
 
 A pseudo interpretation of the structure of the UK Dictionary for addresses
