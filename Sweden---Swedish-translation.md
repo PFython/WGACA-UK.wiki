@@ -99,14 +99,13 @@ We need as a community to fix this together. I have posted this problem descript
 
 ## Postal codes
 
+At present, there are approximately 17,000 postcodes in Sweden.
 The Swedish postal code system is managed by Postnord on behalf of the Swedish Post and Telecom Agency.
 
 The Swedish postal code system is based on a five-digit number combination divided into two groups with three and two digits, respectively. The principle of numbering is that the lower a zip code is, the further south the town lies. Excluded from the principle are postcodes beginning with the number 1, which represents the Stockholm area. The postal resorts are divided into two, three and five positions depending on the size of the town. Larger locations are two-position varieties, really small five-position varieties and other three-position varieties.
 
 Previously, the recommendation was to write two spaces between postal code and city, and that the postal city should be written in capital letters. This is due to limitations in the mechanical sorting. These recommendations are now removed.  
 
-
-  At present, there are approximately 17,000 postcodes in Sweden.
 ### A translation of the Unit_Data_UK to Swedish Unit_Data_SE
 `units = """gram
 kilogram
