@@ -1,5 +1,10 @@
 Add content ...
 
+## Sweden Address, Postal Code issues
+
+Sharing my summary of the issues regarding the way "Kommuner" , "Län" , "Landsting ", "Regioner" and "Postkoder" is handled in Sweden - or rather lack of Open Data, Open APIs that are really useful for all developer ecosystems. I am in the process right now of merging and preparing data sets, structure and APIs for some applications. Please comment and share your oppinions and proposals for next step.
+We need as a community to fix this together. This is posted at Idare integration community as well 
+
 ### A pseudo interpretation of the structure of the Address_Data_UK Dictionary for addresses
  
 `
