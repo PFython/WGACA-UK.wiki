@@ -141,7 +141,9 @@ Stockholm, Göteborg, Malmö has received more and separated companyaddresses fr
 
 11x xx - Ex Stockholm "Gatuadresser"
 
-### 5-digit postcode system - not that common - used at smaller areas very far and distant 
+### 5-digit postcode system 
+
+ not that common - used at smaller areas very far and distant 
 
 ### A translation of the Unit_Data_UK to Swedish Unit_Data_SE
 `units = """gram
