@@ -112,7 +112,27 @@ The Swedish postal code system is managed by Postnord on behalf of the Swedish P
 
 The Swedish postal code system is based on a five-digit number combination divided into two groups with three and two digits, respectively. The principle of numbering is that the lower a zip code is, the further south the town lies. Excluded from the principle are postcodes beginning with the number 1, which represents the Stockholm area. The postal resorts are divided into two, three and five positions depending on the size of the town. Larger locations are two-position varieties, really small five-position varieties and other three-position varieties.
 
-Previously, the recommendation was to write two spaces between postal code and city, and that the postal city should be written in capital letters. This is due to limitations in the mechanical sorting. These recommendations are now removed.  
+Previously, the recommendation was to write two spaces between postal code and city, and that the postal city should be written in capital letters. This is due to limitations in the mechanical sorting. These recommendations are now removed. 
+
+123 45 - 5 digits in a Swedish postalcode
+Sometimes with a space between 3rd and 4th digit. This is getting gradually simplified to not have spaces
+
+2-digit postcode system
+12x xx - the first 2 digits are a "postort" 
+xx3 xx - the 3rd digit is "the form for delivery"
+xxx 45 - the 4th and 5th digit is the "geografic area"
+
+3-digit postcode system
+123 xx - the first 3 digits are "geographical area" for a "postort" ( this used to be the post terminal )
+xxx 4x - the 4th digit is "the form for delivery"
+xxx x5 - the 5th digit is the "geografic area"
+
+There are some exceptions ... all is not covered here
+Stockholm, Göteborg, Malmö has received more and separated companyaddresses from other addresses
+10x xx - Ex Stockholm "Box- och företagsadresser"
+11x xx - Ex Stockholm "Gatuadresser"
+
+5-digit postcode system - not that common - used at smaller areas very far and distant 
 
 ### A translation of the Unit_Data_UK to Swedish Unit_Data_SE
 `units = """gram
