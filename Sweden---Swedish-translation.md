@@ -96,6 +96,9 @@ We need as a community to fix this together. I have posted this problem descript
 
 [Python fixing kommuner and regioner data](https://drive.google.com/open?id=1ykLYINtXUdYXXXtI9q4SwyhCL1_8DHlQ)
 
+## Postal codes
+
+Some issues
 
 ### A translation of the Unit_Data_UK to Swedish Unit_Data_SE
 `units = """gram
