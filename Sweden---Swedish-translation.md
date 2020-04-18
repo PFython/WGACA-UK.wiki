@@ -44,8 +44,7 @@ Add content ...
 		}
 }`
 
-A similar structure for Swedish Dictionary for addresses
-Address_Data_SE
+### A similar structure for Swedish Dictionary for addresses Address_Data_SE
 
 `
 { 
