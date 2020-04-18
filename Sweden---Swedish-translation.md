@@ -33,7 +33,8 @@ plåtburkar (stor)"""
 `
 
 
-A translation of the Product_Data_UK to Swedish Product_Data_SE
+### A translation of the Product_Data_UK to Swedish Product_Data_SE
+
 `
 products =  """Barnartiklar | Board Games / Puzzles
 Barnartiklar | Övningsböcker
@@ -281,8 +282,8 @@ Husdjur | Hund Snacks"""
 `
 
 
-A pseudo interpretation of the structure of the UK Dictionary for addresses
-Address_Data_UK
+### A pseudo interpretation of the structure of the Address_Data_UK Dictionary for addresses
+ 
 `
 { 
 	"Country":{
