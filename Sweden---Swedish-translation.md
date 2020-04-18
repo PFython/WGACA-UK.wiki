@@ -1,8 +1,7 @@
 Add content ...
 
 A translation of the Unit_Data_UK to Swedish
-`
-units = """gram
+`units = """gram
 kilogram
 milliliter
 centiliter
@@ -31,7 +30,6 @@ paket (stor)
 plåtburkar (liten)
 plåtburkar (mellan)
 plåtburkar (stor)"""
-
 `
 
 
