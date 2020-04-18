@@ -45,3 +45,49 @@ Address_Data_UK
 			}
 		}
 }`
+
+A similar structure for Swedish Dictionary for addresses
+Address_Data_SE
+
+`
+{ 
+	'Sweden':{
+		'Kommun 1, Landsting 1' :{
+			'Kommundel 1 K1L1': [
+				'Adress 1',
+				'Adress 2',
+				'Adress 3'
+			 ],
+			 'Kommundel 2 K1L1': [
+				'Adress 4',
+				'Adress 5',
+				'Adress 6'
+			 ]
+			},
+		'Kommun 2, Landsting 1' :{
+			'Kommundel 1 K2L1': [
+				'Adress 7',
+				'Adress 8',
+				'Adress 9'
+			 ],
+			 'Kommundel 2 K2L1': [
+				'Adress 10',
+				'Adress 11',
+				'Adress 12'
+			 ]
+			},
+		'Kommun 1, Landsting 2' :{
+			'Kommundel 1 K1L2': [
+				'Adress 13',
+				'Adress 14',
+				'Adress 15'
+			 ],
+			 'Kommundel 2 K1L2': [
+				'Adress 16',
+				'Adress 17',
+				'Adress 18'
+			 ]		 
+			}
+		}
+}
+`
