@@ -2,8 +2,10 @@ Add content ...
 
 
 
-A pseudo interpretation of the structure of the UP Dictionary for addresses
-`{ 
+A pseudo interpretation of the structure of the UK Dictionary for addresses
+Address_Data_UK
+`
+{ 
 	"Country":{
 		"Bourough 1, City 1" :{
 			"SubArea 1 B1C1": [
