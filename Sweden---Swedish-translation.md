@@ -117,7 +117,7 @@ Previously, the recommendation was to write two spaces between postal code and c
 123 45 - 5 digits in a Swedish postalcode
 Sometimes with a space between 3rd and 4th digit. This is getting gradually simplified to not have spaces
 
-2-digit postcode system
+### 2-digit postcode system
 
 12x xx - the first 2 digits are a "postort" 
 
@@ -125,7 +125,7 @@ xx3 xx - the 3rd digit is "the form for delivery"
 
 xxx 45 - the 4th and 5th digit is the "geografic area"
 
-3-digit postcode system
+### 3-digit postcode system
 
 123 xx - the first 3 digits are "geographical area" for a "postort" ( this used to be the post terminal )
 
@@ -141,7 +141,7 @@ Stockholm, Göteborg, Malmö has received more and separated companyaddresses fr
 
 11x xx - Ex Stockholm "Gatuadresser"
 
-5-digit postcode system - not that common - used at smaller areas very far and distant 
+### 5-digit postcode system - not that common - used at smaller areas very far and distant 
 
 ### A translation of the Unit_Data_UK to Swedish Unit_Data_SE
 `units = """gram
