@@ -108,6 +108,8 @@ There has been several efforts to create "similar" services but they have not ma
 
 The above solution takes 2 Excel spreadsheet from the Agency and fixes them, merges them in the new updated vocabulary of naming kommuner and regioner.
 
+[New_merged_fixed_kommuner_regioner_Sweden](https://drive.google.com/open?id=1wn5TjdInNbOlVlSG5zhMkkyiZ3GIUG8F)
+
 Next step is to fix - Address level details per subarea in the kommuner - all of the logistics is using postal codes and coordinates.
 
 
