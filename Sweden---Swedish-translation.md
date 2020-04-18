@@ -95,6 +95,15 @@ There are 290 municipalities (kommuner) and 21 regions (regioner) in Sweden.
 Sharing my summary of the issues regarding the way "Kommuner" , "Län" , "Landsting ", "Regioner" and "Postkoder" is handled in Sweden - or rather lack of Open Data, Open APIs that are really useful for all developer ecosystems. I am in the process right now of merging and preparing data sets, structure and APIs for some applications. Please comment and share your oppinions and proposals for next step.
 We need as a community to fix this together. I have posted this problem description, its potential solution and how I "solved" it just now at [iDare integration Community](https://community.idare.se/) as well for others to comment.
 
+### Slow and expensive Postal Code service by the agency
+Weekly delivery - 52 deliveries / year - 64 900 SEK
+Monthly delivery - 12 deliveries / year - 29 900 SEK
+Quarterly delivery - 4 deliveries / year - 13 900 SEK
+Annual delivery - 1 delivery / year - 4 900 SEK
+Purchase of single file - 4 900 SEK
+
+There has been several efforts to create "similar" services but they have not managed to keep their services cost effective. All companies make their own solution and handles this very differently.
+
 ### [My solution in Python fixing Swedish kommuner and regioner data](https://drive.google.com/open?id=1ykLYINtXUdYXXXtI9q4SwyhCL1_8DHlQ)
 
 The above solution takes 2 Excel spreadsheet from the Agency and fixes them, merges them in the new updated vocabulary of naming kommuner and regioner.
