@@ -1,0 +1,1 @@
+Translation specific details for different countries
