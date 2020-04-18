@@ -97,6 +97,10 @@ We need as a community to fix this together. I have posted this problem descript
 
 ### [My solution in Python fixing Swedish kommuner and regioner data](https://drive.google.com/open?id=1ykLYINtXUdYXXXtI9q4SwyhCL1_8DHlQ)
 
+The above solution takes 2 Excel spreadsheet from the Agency and fixes them, merges them in the new updated vocabulary of naming kommuner and regioner.
+
+Next step is to fix - Address level details per subarea in the kommuner - all of the logistics is using postal codes and coordinates.
+
 ## Postal codes
 
 At present, there are approximately 17,000 postcodes in Sweden.
