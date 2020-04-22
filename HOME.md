@@ -7,7 +7,7 @@ This Wiki is an experiment to see if it works as a lightweight project managemen
 ## News
 **@Tommy** and **@Aldo** _- feel free to add updates about your localisation work here!_
 
-**20 Apr 2020:** Planned: Public Release 1.0
+**22 Apr 2020:** Planned: Public Release 1.0
 
 **19 Apr 2020:** Planned: Integrate new Karma Forms (feedback forms)
 
