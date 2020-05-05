@@ -7,6 +7,10 @@ This Wiki is an experiment to see if it works as a lightweight project managemen
 ## News
 **@Tommy** and **@Aldo** _- feel free to add updates about your localisation work here!_
 
+** 5 May 2020:** Almost 900,000 UK street addresses now loaded.
+
+** 1 May 2020:** Autocomplete added; 370,000+ UK street addresses added.
+
 **22 Apr 2020:** Planned: Public Release 1.0
 
 **19 Apr 2020:** Planned: Integrate new Karma Forms (feedback forms)
